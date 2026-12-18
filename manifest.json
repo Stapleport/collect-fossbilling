@@ -1,0 +1,18 @@
+{
+  "manifest_version": 1,
+  "type": "payment-gateway",
+  "id": "stapleportcollect",
+  "name": "Stapleport Collect",
+  "version": "0.1.0",
+  "description": "Accept one-time USDT payments for approved USD service invoices with server-side reconciliation.",
+  "author": {
+    "name": "Stapleport",
+    "url": "https://stapleport.com"
+  },
+  "license": "LicenseRef-Stapleport-Free-Use",
+  "homepage_url": "https://collect.stapleport.com/developers/guides/integrations/en/",
+  "requires": {
+    "fossbilling": "0.8.9",
+    "php": ">=8.3"
+  }
+}
