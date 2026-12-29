@@ -23,6 +23,10 @@ Monitor `stapleport_collect` by invoice ID. For expired orders, missing confirma
 
 The plugin sends the treasury, amount, asset, chain and random channel to the Collect API. It reads chain data through the selected network's BNB Chain, PublicNode, Arbitrum or Stapleport RPC. Ensure outbound HTTPS access, accurate system time and sufficient API capacity for your traffic. Use separate databases for different applications.
 
+## Support
+
+For help with setup or a test payment, please email [agent@stapleport.com](mailto:agent@stapleport.com) first. For general questions, you can also use `/ask` in [Collect support on Discord](https://discord.gg/R2mCNM9GgT). Keep keys, checkout links and customer details private.
+
 ## License
 
 Copyright Stapleport. All rights reserved. You may install and use this plugin free of charge for your own services. Redistribution is prohibited. Network and sweep fees may apply.
